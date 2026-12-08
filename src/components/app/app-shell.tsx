@@ -26,6 +26,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import ProfileMenu, { type ShellUser } from "./profile-menu";
+import NavIcon from "./nav-icon";
 import { openFeedback } from "./routes";
 import { PlanProvider } from "./plan-context";
 import { StartSessionProvider } from "./start-dialog";
@@ -74,7 +75,7 @@ const Caret = () => (
 function NavItem({ item, active }: { item: Item; active: boolean }) {
   return (
     <Link href={item.href} className="app-nav-item" data-active={active} aria-current={active ? "page" : undefined}>
-      <item.Icon {...ICON} />
+      <NavIcon Icon={item.Icon} />
       {item.label}
     </Link>
   );
@@ -136,7 +137,7 @@ function SidebarContent({
           <NavItem item={{ label: "Upgrade to Premium", href: "/premium", Icon: Crown }} active={isActive("/premium")} />
         )}
         <button className="app-nav-item" onClick={openFeedback} style={{ border: 0, background: "none", cursor: "pointer" }}>
-          <MessageSquarePlus {...ICON} />
+          <NavIcon Icon={MessageSquarePlus} />
           Send feedback
         </button>
       </Group>
