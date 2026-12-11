@@ -127,7 +127,7 @@ export default function StrideHero() {
         }
         .hero-h1 {
           margin: 0;
-          max-width: 8.4em;
+          max-width: none;
           font-weight: var(--fw-heading);
           font-size: var(--fs-display);
           line-height: var(--lh-display);
@@ -168,6 +168,10 @@ export default function StrideHero() {
           /* the film fades into the page at the bottom, like Linear's hero */
           -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);
           mask-image: linear-gradient(to bottom, #000 62%, transparent 100%);
+        }
+        .hero-media::after {
+          content: ""; position: absolute; inset: 0; pointer-events: none;
+          background: var(--card-sheen);
         }
         /* phones: a taller crop from the left so the app reads at a usable size */
         .hero-media video {

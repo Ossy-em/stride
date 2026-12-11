@@ -12,17 +12,17 @@ const columns = [
   {
     Illo: DriftIllustration,
     title: "Gentle nudges that keep you engaged",
-    body: "Reminders arrive when your attention starts to drift, and bring you back without breaking momentum.",
+    body: "Reminders arrive when your attention starts to drift, and bring you back.",
   },
   {
     Illo: LayersIllustration,
     title: "Real-time support that learns how you work",
-    body: "As Stride learns how you work, it delivers personalized suggestions and timely interventions.",
+    body: "Personalized suggestions and timely interventions, as Stride learns how you work.",
   },
   {
     Illo: RhythmIllustration,
     title: "A personalized view of your focus patterns",
-    body: "Your focus fingerprint maps your patterns and habits, so you understand how you work best.",
+    body: "Your focus fingerprint shows how you work best.",
   },
 ];
 

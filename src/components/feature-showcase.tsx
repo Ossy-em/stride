@@ -25,7 +25,7 @@ const features: Feature[] = [
   {
     id: "predicts",
     title: ["Predicts distraction.", "Protects your focus."],
-    lead: "Stride checks in during your sessions and asks how you feel. Over time, it spots patterns like when you usually drift, what causes it, and what helps.",
+    lead: "Stride checks in during your sessions and spots when you usually drift, what causes it, and what helps.",
     items: ["Focus check", "Feedback", "Interventions", "Drift pattern"],
     cards: [
       { film: "c-timer", alt: "A focus session timer with check-in marks on its timeline", ratio: 690 / 1080, left: 32, top: 6, width: 56, back: true, mobile: "5 / 4" },
@@ -36,7 +36,7 @@ const features: Feature[] = [
   {
     id: "nudges",
     title: ["Short, calm", "messages"],
-    lead: "Sometimes a quick breathing exercise. Sometimes a stretch. Sometimes just a check-in. The more you use it, the more personalized they get.",
+    lead: "A quick breathing exercise, a stretch, or just a check-in. The more you use it, the more personalized they get.",
     items: ["Breathing exercise", "Stretch", "Check-in", "Push notifications"],
     cards: [
       { film: "c-push", alt: "A Stride notification arriving and opening the nudge", ratio: 450 / 780, left: 46, top: 6, width: 40, back: true },
@@ -47,7 +47,7 @@ const features: Feature[] = [
   {
     id: "fingerprint",
     title: ["Your Focus", "Fingerprint"],
-    lead: "It gathers your patterns, habits, strengths, and challenges in one place, and helps you understand how you work best.",
+    lead: "Your patterns, habits, strengths, and challenges in one place.",
     items: ["Peak hours", "Focus by day", "Best day", "Streaks"],
     cards: [
       { film: "c-peak", alt: "Peak hours chart with focus by hour", ratio: 600 / 1080, left: 4, top: 6, width: 54, back: true, mobile: "4 / 3" },
@@ -58,7 +58,7 @@ const features: Feature[] = [
   {
     id: "agent",
     title: ["The Stride", "Agent"],
-    lead: "Get answers from your own sessions and drifts. Turn a deadline into focus blocks in your peak hours. Talk it through, then get back into your session.",
+    lead: "Get answers from your own sessions and drifts. Turn a deadline into focus blocks in your peak hours.",
     items: ["Ask about your patterns", "Plan work into sessions", "Get unstuck"],
     cards: [],
     scene: "agent",
@@ -199,6 +199,11 @@ export default function FeatureShowcase() {
           line-height: 0;
         }
         /* cards behind sink into the page instead of casting shadows */
+        /* soft white sheen over each film, brightest top-left (Linear's cards) */
+        .fs-card::after {
+          content: ""; position: absolute; inset: 0; pointer-events: none;
+          border-radius: inherit; background: var(--card-sheen);
+        }
         .fs-card[data-back] { opacity: 0.45; }
         .fs-card video { display: block; width: 100%; height: 100%; object-fit: cover; }
 

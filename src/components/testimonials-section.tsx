@@ -68,6 +68,7 @@ export default function StrideStories() {
           padding: var(--stack-md);
           border-radius: var(--radius-card);
           box-shadow: inset 0 0 0 var(--hair) var(--hair-color);
+          background: var(--card-sheen);
         }
         .st-card .t-lead { max-width: none; }
 

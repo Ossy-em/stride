@@ -4,7 +4,7 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform, useReducedMotion, MotionValue } from "framer-motion";
 
 const text =
-  "Concentration is difficult to sustain and effortless to lose. The hours dissolve into distractions you hardly notice. Stride exists to safeguard your attention.";
+  "Concentration is difficult to sustain and effortless to lose. Stride exists to safeguard your attention.";
 
 // dark landing: letters fill from a faint grey to the light ink
 const DIM = "#26282c";
